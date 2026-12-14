@@ -1,0 +1,52 @@
+{
+  "baseline": {
+    "best": 992,
+    "mean": 941.5,
+    "median": 936.0,
+    "std_sample": 19.12424749121552,
+    "worst": 925,
+    "success_runs": 20,
+    "mean_feasible_fraction": 1,
+    "best_seed": 20
+  },
+  "penalty_onepoint": {
+    "best": 992,
+    "mean": 969.05,
+    "median": 992.0,
+    "std_sample": 36.930197314450005,
+    "worst": 889,
+    "success_runs": 20,
+    "mean_feasible_fraction": 0.3293083333333333,
+    "best_seed": 1
+  },
+  "penalty_uniform": {
+    "best": 992,
+    "mean": 972.15,
+    "median": 992.0,
+    "std_sample": 36.16086136607979,
+    "worst": 889,
+    "success_runs": 20,
+    "mean_feasible_fraction": 0.3351,
+    "best_seed": 2
+  },
+  "repair_onepoint": {
+    "best": 992,
+    "mean": 968.3,
+    "median": 955.0,
+    "std_sample": 20.918639384152367,
+    "worst": 925,
+    "success_runs": 20,
+    "mean_feasible_fraction": 1.0,
+    "best_seed": 1
+  },
+  "repair_uniform": {
+    "best": 992,
+    "mean": 971.2,
+    "median": 992.0,
+    "std_sample": 27.890009529918547,
+    "worst": 925,
+    "success_runs": 20,
+    "mean_feasible_fraction": 1.0,
+    "best_seed": 1
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "method": "repair_onepoint",
+  "seed": 1,
+  "value_cost_time_missing": [
+    992,
+    150,
+    80,
+    0
+  ],
+  "features": [
+    {
+      "id": 2,
+      "name": "Функция 02",
+      "value": 75,
+      "cost": 7,
+      "time": 5,
+      "requires": []
+    },
+    {
+      "id": 3,
+      "name": "Функция 03",
+      "value": 86,
+      "cost": 17,
+      "time": 11,
+      "requires": []
+    },
+    {
+      "id": 5,
+      "name": "Функция 05",
+      "value": 66,
+      "cost": 11,
+      "time": 2,
+      "requires": []
+    },
+    {
+      "id": 7,
+      "name": "Функция 07",
+      "value": 97,
+      "cost": 19,
+      "time": 12,
+      "requires": []
+    },
+    {
+      "id": 9,
+      "name": "Функция 09",
+      "value": 75,
+      "cost": 6,
+      "time": 7,
+      "requires": [
+        7
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Функция 10",
+      "value": 81,
+      "cost": 13,
+      "time": 6,
+      "requires": []
+    },
+    {
+      "id": 11,
+      "name": "Функция 11",
+      "value": 92,
+      "cost": 13,
+      "time": 2,
+      "requires": [
+        3
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Функция 14",
+      "value": 86,
+      "cost": 19,
+      "time": 8,
+      "requires": [
+        9
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Функция 18",
+      "value": 89,
+      "cost": 17,
+      "time": 9,
+      "requires": []
+    },
+    {
+      "id": 19,
+      "name": "Функция 19",
+      "value": 71,
+      "cost": 11,
+      "time": 3,
+      "requires": []
+    },
+    {
+      "id": 26,
+      "name": "Функция 26",
+      "value": 81,
+      "cost": 5,
+      "time": 6,
+      "requires": [
+        14
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Функция 29",
+      "value": 93,
+      "cost": 12,
+      "time": 9,
+      "requires": []
+    }
+  ]
+}
